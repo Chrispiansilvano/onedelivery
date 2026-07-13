@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OneDelivery · Privacy Policy</title>
+  <!-- Google Font for clean, modern look -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f5f8fc;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      padding: 2rem 1rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      line-height: 1.6;
+      color: #0b1a2e;
+    }
+
+    .privacy-card {
+      max-width: 820px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 28px;
+      box-shadow: 0 20px 40px -12px rgba(0, 20, 30, 0.15), 0 8px 24px -6px rgba(0, 0, 0, 0.05);
+      padding: 2.8rem 2.5rem;
+      transition: all 0.2s ease;
+    }
+
+    /* header */
+    .header {
+      margin-bottom: 2.5rem;
+      border-bottom: 2px solid #eef2f6;
+      padding-bottom: 1.5rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 0.5rem;
+    }
+
+    .brand-icon {
+      font-size: 1.8rem;
+      line-height: 1;
+    }
+
+    .brand-name {
+      font-weight: 700;
+      font-size: 1.6rem;
+      letter-spacing: -0.02em;
+      background: linear-gradient(145deg, #0b2b3e, #1e4b62);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .title-block {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-top: 0.5rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: #0b1a2e;
+    }
+
+    .last-updated {
+      font-size: 0.9rem;
+      font-weight: 400;
+      color: #5d7385;
+      background: #eef2f6;
+      padding: 0.25rem 1rem;
+      border-radius: 40px;
+      display: inline-block;
+    }
+
+    .lead {
+      margin-top: 0.75rem;
+      font-size: 1.05rem;
+      color: #1e3a4f;
+      font-weight: 400;
+      background: #f1f6fa;
+      padding: 0.75rem 1.2rem;
+      border-radius: 18px;
+      border-left: 4px solid #2b6f8a;
+    }
+
+    /* sections */
+    .section {
+      margin-bottom: 2.2rem;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 1rem;
+      border-bottom: 1px dashed #dce3eb;
+      padding-bottom: 0.4rem;
+    }
+
+    .section-number {
+      font-weight: 700;
+      font-size: 1.4rem;
+      color: #1a4d64;
+      background: #e2edf5;
+      width: 36px;
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 40px;
+      flex-shrink: 0;
+      font-feature-settings: "tnum";
+    }
+
+    .section-title {
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: #0b2a3b;
+      letter-spacing: -0.01em;
+    }
+
+    .section-content {
+      padding-left: 0.5rem;
+    }
+
+    .section-content ul,
+    .section-content .info-list {
+      list-style: none;
+      padding: 0;
+      margin: 0.5rem 0 0 0;
+    }
+
+    .section-content li,
+    .info-item {
+      position: relative;
+      padding-left: 1.5rem;
+      margin-bottom: 0.5rem;
+      font-weight: 400;
+      color: #1e3649;
+    }
+
+    .section-content li::before,
+    .info-item::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: #2b6f8a;
+      font-weight: 700;
+      font-size: 1.2rem;
+    }
+
+    .info-list .info-item {
+      padding-left: 1.6rem;
+    }
+
+    .info-list .info-item strong {
+      font-weight: 600;
+      color: #0b2a3b;
+    }
+
+    .inline-badge {
+      background: #e4edf5;
+      color: #104a61;
+      font-weight: 500;
+      padding: 0 0.4rem;
+      border-radius: 6px;
+    }
+
+    .divider-light {
+      margin: 2.2rem 0 1.8rem 0;
+      border: 0;
+      height: 2px;
+      background: linear-gradient(to right, #dfe8f0, transparent);
+    }
+
+    .footer-note {
+      margin-top: 2.5rem;
+      background: #f1f7fc;
+      padding: 1.5rem 1.8rem;
+      border-radius: 24px;
+      border: 1px solid #e1ecf5;
+    }
+
+    .footer-note p {
+      margin-bottom: 0.4rem;
+      font-weight: 500;
+      color: #10415a;
+    }
+
+    .footer-note .brand-footer {
+      font-weight: 700;
+      font-size: 1.2rem;
+      letter-spacing: -0.02em;
+      color: #083445;
+    }
+
+    .footer-note .tagline {
+      font-weight: 400;
+      color: #3a5f73;
+      font-size: 0.95rem;
+    }
+
+    .contact-line {
+      margin-top: 0.8rem;
+      font-weight: 400;
+      color: #1c4b62;
+    }
+
+    .fine-print {
+      font-size: 0.85rem;
+      color: #5b778b;
+      margin-top: 0.25rem;
+    }
+
+    /* responsive */
+    @media (max-width: 600px) {
+      .privacy-card {
+        padding: 1.8rem 1.2rem;
+        border-radius: 20px;
+      }
+
+      h1 {
+        font-size: 1.7rem;
+      }
+
+      .title-block {
+        flex-direction: column;
+        gap: 0.4rem;
+        align-items: flex-start;
+      }
+
+      .section-number {
+        width: 30px;
+        height: 30px;
+        font-size: 1.1rem;
+      }
+
+      .section-title {
+        font-size: 1.2rem;
+      }
+
+      .lead {
+        font-size: 0.95rem;
+        padding: 0.6rem 1rem;
+      }
+
+      .footer-note {
+        padding: 1.2rem;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .privacy-card {
+        padding: 1.2rem 0.9rem;
+      }
+      .brand-name {
+        font-size: 1.3rem;
+      }
+    }
+
+    /* Print-friendly */
+    @media print {
+      body {
+        background: white;
+        padding: 0.5in;
+      }
+      .privacy-card {
+        box-shadow: none;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 1.8rem;
+      }
+      .last-updated {
+        background: #eee;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="privacy-card">
+    <!-- header -->
+    <div class="header">
+      <div class="brand">
+        <span class="brand-icon">🔐</span>
+        <span class="brand-name">OneDelivery</span>
+      </div>
+      <div class="title-block">
+        <h1>Privacy Policy</h1>
+        <span class="last-updated">Last Updated: July 2026</span>
+      </div>
+      <div class="lead">
+        Welcome to OneDelivery. Your privacy is important to us. This Privacy Policy explains how OneDelivery collects, uses, stores, and protects your personal information when you use our mobile application and services.
+      </div>
+    </div>
+
+    <!-- 1. INFORMATION WE COLLECT -->
+    <div class="section">
+      <div class="section-head">
+        <span class="section-number">1</span>
+        <span class="section-title">Information We Collect</span>
+      </div>
+      <div class="section-content">
+        <p style="font-weight: 500; color: #0b2a3b; margin-bottom: 0.3rem;">We may collect the following information:</p>
+        <ul>
+          <li>Full name</li>
+          <li>Phone number</li>
+          <li>Email address</li>
+          <li>Delivery address</li>
+          <li>Payment information (processed securely through third-party payment providers)</li>
+          <li>Device information</li>
+          <li>GPS location (when permission is granted)</li>
+          <li>Order history</li>
+          <li>Customer support communications</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 2. HOW WE USE YOUR INFORMATION -->
+    <div class="section">
+      <div class="section-head">
+        <span class="section-number">2</span>
+        <span class="section-title">How We Use Your Information</span>
+      </div>
+      <div class="section-content">
+        <p style="font-weight: 500; color: #0b2a3b; margin-bottom: 0.3rem;">We use your information to:</p>
+        <ul>
+          <li>Create and manage your account</li>
+          <li>Process and deliver your orders</li>
+          <li>Connect customers with sellers and delivery partners</li>
+          <li>Process payments</li>
+          <li>Improve our services</li>
+          <li>Provide customer support</li>
+          <li>Send order updates and important notifications</li>
+          <li>Detect fraud and enhance platform security</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 3. LOCATION INFORMATION -->
+    <div class="section">
+      <div class="section-head">
+        <span class="section-number">3</span>
+        <span class="section-title">Location Information</span>
+      </div>
+      <div class="section-content">
+        <p>With your permission, OneDelivery collects your device location to:</p>
+        <ul>
+          <li>Display nearby stores and services</li>
+          <li>Calculate delivery fees</li>
+          <li>Track deliveries in real time</li>
+          <li>Improve delivery accuracy</li>
+        </ul>
+        <p style="margin-top: 0.6rem; background: #f1f6fa; padding: 0.4rem 1rem; border-radius: 40px; display: inline-block; font-size: 0.95rem;">
+          You can disable location access in your device settings, although some features may not function properly.
+        </p>
+      </div>
+    </div>
+
+    <!-- 4. PAYMENT INFORMATION -->
+    <div class="section">
+      <div class="section-head">
+        <span class="section-number">4</span>
+        <span class="section-title">Payment Information</span>
+      </div>
+      <div class="section-content">
+        <p>Payments are processed securely through authorized third-party payment providers. OneDelivery does not store your complete payment card details on its servers.</p>
+      </div>
+    </div>
+
+    <!-- 5. SHARING OF INFORMATION -->
+    <div class="section">
+      <div class="section-head">
+        <span class="section-number">5</span>
+        <span class="section-title">Sharing of Information</span>
+      </div>
+      <div class="section-content">
+        <p>We may share your information with:</p>
+        <ul>
+          <li>Sellers to fulfill your orders</li>
+          <li>Delivery partners for deliveries</li>
+          <li>Payment service providers</li>
+          <li>Government authorities where required by law</li>
+        </ul>
+        <p style="margin-top: 0.6rem; font-weight: 500; color: #10415a;">We do not sell your personal information to third parties.</p>
+      </div>
+    </div>
+
+    <!-- 6. DATA SECURITY -->
+    <div class="section">
+      <div class="section-head">
+        <span class="section-number">6</span>
+        <span class="section-title">Data Security</span>
+      </div>
+      <div class="section-content">
+        <p>We implement appropriate technical and organizational security measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction.</p>
+        <p style="margin-top: 0.5rem; background: #f1f6fa; padding: 0.4rem 1rem; border-radius: 40px; display: inline-block; font-size: 0.95rem;">
+          However, no internet transmission or electronic storage method is completely secure.
+        </p>
+      </div>
+    </div>
+
+    <!-- 7. DATA RETENTION -->
+    <div class="section">
+      <div class="section-head">
+        <span class="section-number">7</span>
+        <span class="section-title">Data Retention</span>
+      </div>
+      <div class="section-content">
+        <p>We retain your information only for as long as necessary to:</p>
+        <ul>
+          <li>Provide our services</li>
+          <li>Comply with legal obligations</li>
+          <li>Resolve disputes</li>
+          <li>Prevent fraud</li>
+          <li>Enforce our Terms &amp; Conditions</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 8. YOUR RIGHTS -->
+    <div class="section">
+      <div class="section-head">
+        <span class="section-number">8</span>
+        <span class="section-title">Your Rights</span>
+      </div>
+      <div class="section-content">
+        <p>You may have the right to:</p>
+        <ul>
+          <li>Access your personal information</li>
+          <li>Correct inaccurate information</li>
+          <li>Delete your account (subject to legal requirements)</li>
+          <li>Withdraw certain permissions</li>
+          <li>Request assistance regarding your personal data</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 9. COOKIES & ANALYTICS -->
+    <div class="section">
+      <div class="section-head">
+        <span class="section-number">9</span>
+        <span class="section-title">Cookies &amp; Analytics</span>
+      </div>
+      <div class="section-content">
+        <p>OneDelivery may use cookies and similar technologies to improve user experience, analyze app performance, and enhance our services.</p>
+      </div>
+    </div>
+
+    <!-- 10. CHILDREN'S PRIVACY -->
+    <div class="section">
+      <div class="section-head">
+        <span class="section-number">10</span>
+        <span class="section-title">Children's Privacy</span>
+      </div>
+      <div class="section-content">
+        <p>OneDelivery is not intended for children under the age of 18. We do not knowingly collect personal information from children.</p>
+      </div>
+    </div>
+
+    <!-- 11. CHANGES TO THIS PRIVACY POLICY -->
+    <div class="section">
+      <div class="section-head">
+        <span class="section-number">11</span>
+        <span class="section-title">Changes to This Privacy Policy</span>
+      </div>
+      <div class="section-content">
+        <p>We may update this Privacy Policy from time to time. Any changes will be posted within the application, and the updated date will be revised accordingly.</p>
+      </div>
+    </div>
+
+    <!-- 12. CONTACT US -->
+    <div class="section">
+      <div class="section-head">
+        <span class="section-number">12</span>
+        <span class="section-title">Contact Us</span>
+      </div>
+      <div class="section-content">
+        <p>If you have any questions regarding this Privacy Policy or your personal information, please contact the OneDelivery Support Team.</p>
+      </div>
+    </div>
+
+    <!-- footer / closing -->
+    <hr class="divider-light">
+
+    <div class="footer-note">
+      <p>By using OneDelivery, you acknowledge that you have read, understood, and agreed to this Privacy Policy.</p>
+      <div style="margin-top: 0.7rem;">
+        <span class="brand-footer">OneDelivery</span>
+        <span class="tagline"> — From Anywhere to You.</span>
+      </div>
+      <div class="contact-line">
+        📧 privacy@onedelivery.co.tz &nbsp;·&nbsp; 📞 +255  xxx xxx
+      </div>
+      <div class="fine-print">
+        * This document is an electronic record and is valid as of July 2026.
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
