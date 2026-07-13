@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>OneDelivery · Account Deletion Request</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body {
+    min-height:100vh;
+    background:#f5f8fc;
+    font-family:'Inter',sans-serif;
+    color:#0b1a2e;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+
+.container {
+
+    width:100%;
+    max-width:520px;
+    background:white;
+    border-radius:28px;
+    padding:40px 35px;
+
+    box-shadow:
+    0 20px 40px -12px rgba(0,20,30,.15),
+    0 8px 24px -6px rgba(0,0,0,.05);
+
+}
+
+
+.brand {
+
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin-bottom:25px;
+
+}
+
+
+.logo {
+
+    font-size:30px;
+
+}
+
+
+.brand-name {
+
+    font-size:26px;
+    font-weight:700;
+
+    background:linear-gradient(
+        145deg,
+        #0b2b3e,
+        #1e4b62
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+}
+
+
+h1 {
+
+    font-size:28px;
+    margin-bottom:12px;
+    color:#0b1a2e;
+
+}
+
+
+.description {
+
+    color:#40596b;
+    line-height:1.6;
+    margin-bottom:30px;
+
+}
+
+
+
+.info-box {
+
+    background:#f1f6fa;
+    border-left:4px solid #2b6f8a;
+
+    padding:15px 18px;
+    border-radius:15px;
+
+    margin-bottom:30px;
+
+    color:#214257;
+    font-size:14px;
+
+}
+
+
+
+label {
+
+    display:block;
+    font-weight:600;
+    margin-bottom:8px;
+
+}
+
+
+input {
+
+    width:100%;
+    padding:14px 16px;
+
+    border-radius:14px;
+    border:1px solid #d7e1e8;
+
+    font-size:15px;
+    outline:none;
+
+    transition:.2s;
+
+}
+
+
+
+input:focus {
+
+    border-color:#2b6f8a;
+
+    box-shadow:0 0 0 3px rgba(43,111,138,.15);
+
+}
+
+
+
+button {
+
+    width:100%;
+
+    margin-top:22px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#123f54;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.2s;
+
+}
+
+
+
+button:hover {
+
+    background:#0b2b3e;
+
+}
+
+
+
+button:disabled {
+
+    opacity:.7;
+    cursor:not-allowed;
+
+}
+
+
+
+.loader {
+
+    width:18px;
+    height:18px;
+
+    border:3px solid rgba(255,255,255,.4);
+
+    border-top-color:white;
+
+    border-radius:50%;
+
+    display:inline-block;
+
+    animation:spin .8s linear infinite;
+
+    vertical-align:middle;
+
+}
+
+
+
+@keyframes spin {
+
+    to {
+        transform:rotate(360deg);
+    }
+
+}
+
+
+
+.message {
+
+    display:none;
+
+    margin-top:25px;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    font-size:15px;
+
+    line-height:1.5;
+
+}
+
+
+
+.success {
+
+    background:#eaf7ef;
+
+    color:#166534;
+
+    border:1px solid #bbdfc5;
+
+}
+
+
+
+.error {
+
+    background:#fff0f0;
+
+    color:#9b1c1c;
+
+}
+
+
+
+.footer {
+
+    margin-top:35px;
+
+    padding-top:20px;
+
+    border-top:1px solid #eef2f6;
+
+    text-align:center;
+
+    color:#587083;
+
+    font-size:13px;
+
+}
+
+
+
+.footer strong {
+
+    color:#083445;
+
+}
+
+
+
+@media(max-width:500px){
+
+    .container{
+
+        padding:30px 20px;
+
+    }
+
+
+    h1{
+
+        font-size:24px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+    <div class="brand">
+
+        <span class="logo">🔐</span>
+
+        <span class="brand-name">
+            OneDelivery
+        </span>
+
+    </div>
+
+
+
+    <h1>
+        Request Account Deletion
+    </h1>
+
+
+    <p class="description">
+
+        If you would like to delete your OneDelivery account and associated personal data,
+        please submit your request below.
+
+    </p>
+
+
+
+    <div class="info-box">
+
+        After submitting this request, our support team will review and process your
+        account deletion request. Some information may be retained where required by law.
+
+    </div>
+
+
+
+
+    <form id="deleteForm">
+
+
+        <label>
+            Account Email Address
+        </label>
+
+
+        <input 
+            type="email"
+            id="email"
+            placeholder="example@email.com"
+            required
+        >
+
+
+
+        <button id="submitBtn" type="submit">
+
+            Submit Deletion Request
+
+        </button>
+
+
+
+    </form>
+
+
+
+    <div id="message" class="message"></div>
+
+
+
+
+    <div class="footer">
+
+        <strong>
+            OneDelivery
+        </strong>
+
+        — From Anywhere to You.
+
+        <br><br>
+
+        📧 info@onedelivery.co.tz
+
+        <br>
+
+        📞 +255 756 083 481
+
+    </div>
+
+
+
+</div>
+
+
+
+
+<script>
+
+
+const form = document.getElementById("deleteForm");
+
+const button = document.getElementById("submitBtn");
+
+const message = document.getElementById("message");
+
+
+
+form.addEventListener("submit", async function(e){
+
+
+    e.preventDefault();
+
+
+
+    const email = document.getElementById("email").value;
+
+
+
+    if(!email){
+
+        return;
+
+    }
+
+
+
+    button.disabled=true;
+
+
+    button.innerHTML =
+    `<span class="loader"></span> Processing...`;
+
+
+
+
+    message.style.display="none";
+
+
+
+    try{
+
+
+        /*
+          Replace this with your backend API:
+
+          await fetch("/api/account-deletion-request",{
+              method:"POST",
+              headers:{
+                "Content-Type":"application/json"
+              },
+              body:JSON.stringify({
+                  email:email
+              })
+          });
+
+        */
+
+
+
+        await new Promise(resolve =>
+            setTimeout(resolve,1500)
+        );
+
+
+
+        message.className="message success";
+
+        message.innerHTML=
+        `
+        Your account deletion request has been submitted successfully.
+        Our support team will review your request and contact you if additional
+        information is required.
+        `;
+
+
+        message.style.display="block";
+
+        form.reset();
+
+
+
+    }
+    catch(error){
+
+
+        message.className="message error";
+
+        message.innerHTML=
+        `
+        Something went wrong. Please try again later.
+        `;
+
+
+        message.style.display="block";
+
+
+    }
+
+
+
+    button.disabled=false;
+
+    button.innerHTML=
+    "Submit Deletion Request";
+
+
+
+});
+
+
+</script>
+
+
+</body>
+</html>
